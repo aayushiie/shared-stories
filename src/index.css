@@ -1,0 +1,44 @@
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: none;
+  text-align: left;
+}
+
+/* :root {
+  --font-display: "Harmond Expanded", Georgia, serif;
+  --font-display-narrow: "Harmond Condensed", Georgia, serif;
+  --font-text: "IBM Plex Mono", ui-monospace, monospace;
+} */
+
+:root {
+  --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --font-text: "DM Mono", ui-monospace, monospace;
+  --bg: #f5e1d3; /* blush paper */
+  --ink: #2b1233; /* deep aubergine */
+  --light: #ffcdb8; /* apricot */
+  --accent: #e8452c; /* vermilion, the filled line and the gallery panels */
+}
+
+body {
+  /* font-family: var(--font-text);
+  font-size: 15px;
+  line-height: 1.65; */
+  font-family: var(--font-text);
+  font-size: 15px;
+  line-height: 1.65;
+  min-height: 100vh;
+  color: var(--ink);
+}
+
+::selection {
+  background: var(--light);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+}
